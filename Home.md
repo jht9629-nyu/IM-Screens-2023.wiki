@@ -1,4 +1,4 @@
-# Welcome to the Interactive Multi Screen Experiences Wiki!!
+# Welcome to the Interactive Multi Screen Experiences Wiki!
 
 ## Week 01 Homework
 
