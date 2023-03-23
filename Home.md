@@ -1,10 +1,10 @@
 # Welcome to the Interactive Multi Screen Experiences Wiki!!
 
-- what is this class about?
+## Week 01 Homework
 
-- what tools are going to use?
+- xxxx
+- [details](https://github.com/jht9629-nyu/IM-Screens-2023/blob/main/weeks/01_intro.md#homework-week01)
 
-- your data: 
-  - Public 
-  - Private 
-  - Preservation
+**Week 01 Homework Links**
+
+- Your NickName -- [Title of homework](Link to your homework sketch ims01-nickname)
