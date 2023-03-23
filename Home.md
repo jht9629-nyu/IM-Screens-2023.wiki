@@ -1,4 +1,4 @@
-# Welcome to the IM-Screens wiki!
+# Welcome to the Interactive Multi Screen Experiences Wiki!!
 
 - what is this class about?
 
