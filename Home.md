@@ -13,3 +13,4 @@
 - Haonan -- [DANCING TIME](https://editor.p5js.org/qhnaaa/sketches/ZS1GFojlh ims11-Haonan)
 - ims12-Dongxu -- [Invert cam](https://editor.p5js.org/dx444/sketches/rt04t6ZMk ims12-Dongxu)
 - oy312-olive -- [Heat Cam and Perlin Noise] https://editor.p5js.org/oy312/sketches/bwx18-eLe ims01-olive
+- Anvay -- [Generative Strokes] (https://editor.p5js.org/anvay11/sketches/oifN_Sphx)
