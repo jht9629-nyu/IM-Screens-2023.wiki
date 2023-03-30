@@ -12,3 +12,4 @@
 - ims01-armon -- [REMEMBERING HOW SHADERS WORK LMAO](https://editor.p5js.org/armonnaeini/sketches/S_O4oYSA0)
 - Haonan -- [DANCING TIME](https://editor.p5js.org/qhnaaa/sketches/ZS1GFojlh ims11-Haonan)
 - ims12-Dongxu -- [Invert cam](https://editor.p5js.org/dx444/sketches/rt04t6ZMk ims12-Dongxu)
+- oy312-olive -- [Heat Cam and Perlin Noise] https://editor.p5js.org/oy312/sketches/bwx18-eLe
