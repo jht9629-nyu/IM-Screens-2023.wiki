@@ -1,6 +1,6 @@
 # 07-Lan
 
-Week 1
+# Week 1
 
 Sketch: https://editor.p5js.org/yichun/sketches/aAOluyJLm
 
