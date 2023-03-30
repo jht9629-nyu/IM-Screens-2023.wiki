@@ -1,3 +1,8 @@
 # Riho Hagi
 
-https://editor.p5js.org/rh3555/sketches/0Vvrx-wa5
+https://editor.p5js.org/rh3555/full/0Vvrx-wa5
+
+Title: "The Unseen Identity"
+
+This interactive art installation uses real-time camera technology to black out the viewer's image, erasing distinctions like race and gender, and leaving only the word "who" in the background. This thought-provoking piece encourages self-reflection beyond the constraints of physical appearance and societal labels.
+
