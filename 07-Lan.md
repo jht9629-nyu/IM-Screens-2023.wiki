@@ -18,15 +18,13 @@ I also train one simple model on the teachable machine.
 # week2 
 
 Choose a key you like to fullscreen the p5 sketch!
-
-`function keyPressed() {`
-
-  `if (keyCode === UP_ARROW) {`
-
-    `let fs = fullscreen();`
-
-    `fullscreen(!fs);`
-
-  `}`
-
-`}`
+------
+function keyPressed() {
+  
+  if (keyCode === UP_ARROW) {
+  
+    let fs = fullscreen();
+    fullscreen(!fs);
+    
+  }
+}
