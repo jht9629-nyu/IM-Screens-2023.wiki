@@ -1,1 +1,13 @@
 # 07-Lan
+
+Week 1
+
+Sketch: https://editor.p5js.org/yichun/sketches/aAOluyJLm
+
+I am interested in machine learning to affect the output in p5!
+So I found the small game made by one of my classmates Keyi.
+I also train one simple model on the teachable machine.
+
+![螢幕錄製 2023-03-30 上午11 14 54](https://user-images.githubusercontent.com/97862198/228885177-a6a47b4b-d46a-4d32-a203-28ffb19a8b6d.gif)
+
+![螢幕錄製 2023-03-30 上午11 24 09](https://user-images.githubusercontent.com/97862198/228886171-15bf4428-2e36-4bae-bb4c-9c2b99cfcf6e.gif)
