@@ -11,3 +11,17 @@ I also train one simple model on the teachable machine.
 ![螢幕錄製 2023-03-30 上午11 14 54](https://user-images.githubusercontent.com/97862198/228885177-a6a47b4b-d46a-4d32-a203-28ffb19a8b6d.gif)
 
 ![螢幕錄製 2023-03-30 上午11 24 09](https://user-images.githubusercontent.com/97862198/228886171-15bf4428-2e36-4bae-bb4c-9c2b99cfcf6e.gif)
+
+
+***
+
+# week2 
+
+Choose a key you like to fullscreen the p5 sketch!
+
+function keyPressed() {
+  if (keyCode === UP_ARROW) {
+    let fs = fullscreen();
+    fullscreen(!fs);
+  }
+}
