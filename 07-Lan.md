@@ -20,9 +20,11 @@ I also train one simple model on the teachable machine.
 Choose a key you like to fullscreen the p5 sketch!
 ------
 
+```
 function keyPressed() {
   if (keyCode === UP_ARROW) {
     let fs = fullscreen();
     fullscreen(!fs);
   }
 }
+```
