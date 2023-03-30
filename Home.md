@@ -1,5 +1,7 @@
 # Welcome to the Interactive Multi Screen Experiences Wiki!
 
+[Screen allocation spreadsheet](https://docs.google.com/spreadsheets/d/1eMLdZauqS5qzDRSNc-vvDSxh_qcqqEmpMbMYTgt_4w4/edit#gid=0)
+
 ## Week 01 Homework
 
 - find a p5js sketch that tickles your fancy
