@@ -12,7 +12,7 @@
 - ims01-armon -- [REMEMBERING HOW SHADERS WORK LMAO](https://editor.p5js.org/armonnaeini/sketches/S_O4oYSA0)
 - Haonan -- [DANCING TIME](https://editor.p5js.org/qhnaaa/sketches/ZS1GFojlh)
 - ims12-Dongxu -- [Invert cam](https://editor.p5js.org/dx444/sketches/rt04t6ZMk)
-- oy312-olive -- [Heat Cam and Perlin Noise] https://editor.p5js.org/oy312/sketches/bwx18-eLe ims01-olive
+- ims14-olive -- [Heat Cam and Perlin Noise] https://editor.p5js.org/oy312/sketches/bwx18-eLe
 - Anvay -- [Generative Strokes] (https://editor.p5js.org/anvay11/sketches/oifN_Sphx)
 - Long -- [Night Sky] (https://editor.p5js.org/iscodd/sketches/heiaUJ4m4)
 - Annan-- [Maze] (https://editor.p5js.org/ay2494/sketches/bjPI3QPcN)
