@@ -2,6 +2,15 @@
 
 [Screen allocation spreadsheet](https://docs.google.com/spreadsheets/d/1eMLdZauqS5qzDRSNc-vvDSxh_qcqqEmpMbMYTgt_4w4/edit#gid=0)
 
+## Week 02 Homework
+
+- prepare a p5js sketch on one of the screens in the hall
+- [details](https://github.com/jht9629-nyu/IM-Screens-2023/blob/main/weeks/02_code.md#homework-week02)
+
+**Week 02 Homework Links**
+
+- Your NickName -- [Title of homework](Link to your homework sketch named ims02-nickname)
+
 ## Week 01 Homework
 
 - find a p5js sketch that tickles your fancy
