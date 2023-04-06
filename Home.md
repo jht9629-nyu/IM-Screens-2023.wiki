@@ -18,7 +18,7 @@
 - Maria -- [Alien world](https://editor.p5js.org/mpm9038/sketches/Lx8PhzBRD)
 - Anvay -- [Dots] (https://editor.p5js.org/anvay11/sketches/xPJtX3GwJ)
 - Annan -- [mirror mirror] (https://editor.p5js.org/ay2494/sketches/6HjxIJ98y)
-- ims07-Lan -- [code](https://editor.p5js.org/yichun/sketches/reEzr9k6T)[Preview](https://multiscreen-week2-test.netlify.app/)
+- ims07-Lan -- [code](https://editor.p5js.org/yichun/sketches/reEzr9k6T) / [Preview](https://multiscreen-week2-test.netlify.app/)
 ## Week 01 Homework
 
 - find a p5js sketch that tickles your fancy
