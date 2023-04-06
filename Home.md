@@ -14,6 +14,7 @@
 - Guzmanpurple -- [ims01-Guzmanpurple](https://editor.p5js.org/guzmanpurple/sketches/6lYEecWQV)
 - Haonan -- [ims11-Haonan](https://editor.p5js.org/qhnaaa/sketches/K4dgdNvLo)
 - Dongxu Xie--[Piexl] (https://editor.p5js.org/dx444/sketches/s4WJUt2eS)
+- Long -- [Night Sky work in progress with Posenet](https://editor.p5js.org/iscodd/sketches/1yQTxD1OB)
 
 ## Week 01 Homework
 
