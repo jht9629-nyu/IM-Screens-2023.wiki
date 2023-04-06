@@ -20,6 +20,8 @@
 - Annan -- [mirror mirror] (https://editor.p5js.org/ay2494/sketches/6HjxIJ98y)
 - ims07-Lan -- [code](https://editor.p5js.org/yichun/sketches/reEzr9k6T) / [Preview](https://multiscreen-week2-test.netlify.app/)
 - Yulin -- [perlinNoise](https://editor.p5js.org/Yulin/sketches/petgoW_3o)
+- Riho -- [Glitch](https://final-algorave.glitch.me/)
+
 ## Week 01 Homework
 
 - find a p5js sketch that tickles your fancy
