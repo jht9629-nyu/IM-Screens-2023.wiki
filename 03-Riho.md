@@ -10,5 +10,9 @@ This interactive art installation uses real-time camera technology to black out 
 
 ## week2
 
+### Hydra + posenet + p5.js
 https://final-algorave.glitch.me/
+
+### doc lab 
+
 https://doclab-sigma.vercel.app/
