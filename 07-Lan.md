@@ -26,3 +26,9 @@ function keyPressed() {
   }
 }
 ```
+
+![螢幕錄製 2023-04-06 上午11 22 59](https://user-images.githubusercontent.com/97862198/230425902-46e514d5-bf15-4aa9-a88e-f770e4ff45a1.gif)
+
+![IMG_6519](https://user-images.githubusercontent.com/97862198/230426154-e3c43f41-6ba2-4f1b-89c6-978c9e211230.JPG)
+
+
