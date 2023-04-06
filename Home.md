@@ -21,6 +21,7 @@
 - ims07-Lan -- [code](https://editor.p5js.org/yichun/sketches/reEzr9k6T) / [Preview](https://multiscreen-week2-test.netlify.app/)
 - Yulin -- [perlinNoise](https://editor.p5js.org/Yulin/sketches/petgoW_3o)
 - Riho -- [Hydra with posenet](https://final-algorave.glitch.me/)
+- Olive -- [thermal camera beginnings] (https://editor.p5js.org/oy312/full/ybWV-Pghm)
 
 ## Week 01 Homework
 
