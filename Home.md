@@ -13,7 +13,7 @@
 - ims02-armon -- [COLOR MY FUCKING WORLD](https://codesandbox.io/s/react-three-twisted-sphere-2-rifvuf?file=/src/App.js)
 - Guzmanpurple -- [ims01-Guzmanpurple](https://editor.p5js.org/guzmanpurple/full/MPljmdRBi)
 - Haonan -- [ims11-Haonan](https://editor.p5js.org/qhnaaa/sketches/K4dgdNvLo)
-- Dongxu Xie--[Piexl] (https://editor.p5js.org/dx444/sketches/s4WJUt2eS)
+- Dongxu Xie--[Piexl](https://editor.p5js.org/dx444/sketches/s4WJUt2eS)
 - Long -- [Night Sky work in progress with Posenet](https://editor.p5js.org/iscodd/sketches/vLEsdpbk-)
 - Maria -- [Alien world](https://editor.p5js.org/mpm9038/sketches/Lx8PhzBRD)
 - Anvay -- [Dots] (https://editor.p5js.org/anvay11/sketches/xPJtX3GwJ)
