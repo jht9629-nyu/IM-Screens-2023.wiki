@@ -2,6 +2,15 @@
 
 [Screen allocation spreadsheet](https://docs.google.com/spreadsheets/d/1eMLdZauqS5qzDRSNc-vvDSxh_qcqqEmpMbMYTgt_4w4/edit#gid=0)
 
+## Week 03 Homework
+
+- Create a p5js sketch that reacts to time and plays full screen
+- [details](https://github.com/jht9629-nyu/IM-Screens-2023/blob/main/weeks/03_time.md#homework-week03)
+
+**Week 03 Homework Links**
+
+- Your NickName -- [Title of homework](Link to your homework sketch named ims03-nickname)
+
 ## Week 02 Homework
 
 - prepare a p5js sketch on one of the screens in the hall
