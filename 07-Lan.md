@@ -38,25 +38,7 @@ function keyPressed() {
 
 Sketch:  https://editor.p5js.org/yichun/full/E8ob3glGd
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 who put the content in the footer > <"
 
 ***
