@@ -14,6 +14,7 @@
 - Haonan -- [TimeParticle](https://editor.p5js.org/qhnaaa/sketches/4d6FoTKTe)
 - Maria -- [Balance.pixels](https://editor.p5js.org/mpm9038/full/n49D1vRbt)
 - Long -- [Paint with Hands](https://iscodd.github.io/ims/ims03-Long/)
+- Anvay -- [Drop](https://editor.p5js.org/anvay11/sketches/7yPVhoIoJ)
 
 ## Week 02 Homework
 
