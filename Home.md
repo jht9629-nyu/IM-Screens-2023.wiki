@@ -15,6 +15,7 @@
 - Maria -- [Balance.pixels](https://editor.p5js.org/mpm9038/full/n49D1vRbt)
 - Long -- [Paint with Hands](https://iscodd.github.io/ims/ims03-Long/)
 - Anvay -- [Drop](https://editor.p5js.org/anvay11/sketches/7yPVhoIoJ)
+- Olive -- [Lava Lamp] (https://editor.p5js.org/oy312/sketches/peVk5LY50)
 
 ## Week 02 Homework
 
