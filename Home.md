@@ -12,6 +12,7 @@
 - Your NickName -- [Title of homework](Link to your homework sketch named ims03-nickname)
 - Yulin -- [RotatingFlower](https://editor.p5js.org/Yulin/sketches/NNAYdjWRa)
 - Haonan -- [TimeParticle](https://editor.p5js.org/qhnaaa/sketches/4d6FoTKTe)
+- Maria -- [Balance.pixels](https://editor.p5js.org/mpm9038/full/n49D1vRbt)
 
 ## Week 02 Homework
 
