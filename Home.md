@@ -18,6 +18,7 @@
 - Olive -- [Lava Lamp] (https://editor.p5js.org/oy312/sketches/peVk5LY50)
 - Riho -- [Circles](https://editor.p5js.org/rh3555/full/jGN5T5Yh_)
 - Mathew -- [Butte Clock](https://editor.p5js.org/molson/sketches/4i7e1HLtr)
+- Dongxu -- [Pixel effect](https://editor.p5js.org/dx444/sketches/rjoYNsKaT)
 
 ## Week 02 Homework
 
