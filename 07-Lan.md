@@ -32,8 +32,31 @@ function keyPressed() {
 ![IMG_6519](https://user-images.githubusercontent.com/97862198/230426154-e3c43f41-6ba2-4f1b-89c6-978c9e211230.JPG)
 
 
-***
+
 
 #Week3
 
 Sketch:  https://editor.p5js.org/yichun/full/E8ob3glGd
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+***
