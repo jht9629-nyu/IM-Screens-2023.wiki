@@ -13,6 +13,7 @@
 - Yulin -- [RotatingFlower](https://editor.p5js.org/Yulin/sketches/NNAYdjWRa)
 - Haonan -- [TimeParticle](https://editor.p5js.org/qhnaaa/sketches/4d6FoTKTe)
 - Maria -- [Balance.pixels](https://editor.p5js.org/mpm9038/full/n49D1vRbt)
+- Long -- [Paint with Hands](https://editor.p5js.org/iscodd/sketches/QzBF2ODYp)
 
 ## Week 02 Homework
 
