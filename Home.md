@@ -17,6 +17,7 @@
 - Anvay -- [Drop](https://editor.p5js.org/anvay11/sketches/7yPVhoIoJ)
 - Olive -- [Lava Lamp] (https://editor.p5js.org/oy312/sketches/peVk5LY50)
 - Riho -- [Circles](https://editor.p5js.org/rh3555/full/jGN5T5Yh_)
+- Mathew -- [Butte Clock](https://editor.p5js.org/molson/sketches/4i7e1HLtr)
 
 ## Week 02 Homework
 
