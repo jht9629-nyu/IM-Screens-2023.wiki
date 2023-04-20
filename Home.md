@@ -16,7 +16,7 @@
 - Bruce [Final] (https://editor.p5js.org/MagiTheProphet/sketches/KlJN_fdG-) (https://editor.p5js.org/MagiTheProphet/sketches/1z_cPuBcE)
 - Armon -- [Final slides] (https://docs.google.com/presentation/d/1Hlzud-398aHUuOHv7vAHeZTbjZhyLSa9zvDrTZmSawY/edit?usp=sharing)
 - Carla -- final https://guzmanpurple.github.io/Road-to-Home/timed/
-
+- Yulin -- [Final proposal](https://cuddly-booklet-2ad.notion.site/IM-Screens-a11e2c90db36473a91abbf903a693d97)
 
 ## Week 03 Homework
 
