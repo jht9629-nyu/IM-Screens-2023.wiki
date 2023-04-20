@@ -18,6 +18,7 @@
 - Carla -- final https://guzmanpurple.github.io/Road-to-Home/timed/
 - Yulin -- [Final proposal](https://cuddly-booklet-2ad.notion.site/IM-Screens-a11e2c90db36473a91abbf903a693d97)
 - Dongxu --[Final](https://editor.p5js.org/dx444/sketches/SpQ-2wByn)
+- Long -- [Final Proposal](https://editor.p5js.org/iscodd/full/XuwNxnnPt)
 
 ## Week 03 Homework
 
