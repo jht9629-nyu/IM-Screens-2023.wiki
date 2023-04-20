@@ -19,6 +19,7 @@
 - Yulin -- [Final proposal](https://cuddly-booklet-2ad.notion.site/IM-Screens-a11e2c90db36473a91abbf903a693d97)
 - Dongxu --[Final](https://editor.p5js.org/dx444/sketches/SpQ-2wByn)
 - Long -- [Final Proposal](https://editor.p5js.org/iscodd/full/XuwNxnnPt)
+- Haonan -- [Final Proposal](https://www.notion.so/haonanqi/W4-Apr-13-492c6fb8668c4610b15ff696ad8b5cac?pvs=4)
 
 ## Week 03 Homework
 
