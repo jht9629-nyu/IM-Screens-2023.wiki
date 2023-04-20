@@ -11,6 +11,7 @@
 
 - Your NickName -- [Title of homework](Link to your homework sketch named ims04-nickname)
 - Olive -- [final] https://editor.p5js.org/oy312/sketches/dnMqXDM5j
+- Mathew -- [Final project proposal slides] (https://docs.google.com/presentation/d/1AXSu6VtTYllZUw5RyzHdl-FiAyXIpQQRzPgpF0Myv1I/edit?usp=sharing)
 
 ## Week 03 Homework
 
