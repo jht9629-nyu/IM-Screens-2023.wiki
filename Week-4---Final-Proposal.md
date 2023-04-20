@@ -1,7 +1,7 @@
 For my final, I would like to rework this code that I found on open processing to create the same grain effect over images or video. For the final output, I'd like to have it running on one of the monitors on the floor and create physical prints of the results if possible. I really enjoy the thin grainy almost sand-like effect that grows over time. If for some reason, I can't figure out how to map these points to an existing image, I'd like to play around with how I can make this sketch audio reactive - using ffts to alter the shape in surprising ways. 
 
 The geometry reminds me of this:
-<iframe width="560" height="315" src="https://www.youtube.com/embed/1KEjtcsZ4TI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+[Noise Patterns](<iframe width="560" height="315" src="https://www.youtube.com/embed/1KEjtcsZ4TI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>)
 
 [https://editor.p5js.org/oy312/sketches/dnMqXDM5j](https://editor.p5js.org/oy312/sketches/dnMqXDM5j)
 
