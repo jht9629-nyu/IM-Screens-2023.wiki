@@ -13,7 +13,7 @@
 - Olive -- [final] https://editor.p5js.org/oy312/sketches/dnMqXDM5j
 - Mathew -- [Final project proposal slides] (https://docs.google.com/presentation/d/1AXSu6VtTYllZUw5RyzHdl-FiAyXIpQQRzPgpF0Myv1I/edit?usp=sharing)
 - Maria --[Final - ART](https://editor.p5js.org/mpm9038/sketches/6CbWUL5PT)
-- Bruce [Final] (https://editor.p5js.org/MagiTheProphet/sketches/KlJN_fdG-)(https://editor.p5js.org/MagiTheProphet/sketches/1z_cPuBcE)
+- Bruce [Final] (https://editor.p5js.org/MagiTheProphet/sketches/KlJN_fdG-) (https://editor.p5js.org/MagiTheProphet/sketches/1z_cPuBcE)
 
 ## Week 03 Homework
 
