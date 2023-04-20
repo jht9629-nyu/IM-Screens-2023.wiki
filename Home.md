@@ -4,7 +4,7 @@
 
 ## Week 04 Homework
 
-- Create a p5js sketch that reacts to time and plays full screen
+- prepare your final project proposal
 - [details](https://github.com/jht9629-nyu/IM-Screens-2023/blob/main/weeks/04_video.md#homework-week04)
 
 **Week 04 Homework Links**
@@ -33,7 +33,6 @@
 - Lan -- [clock](https://editor.p5js.org/yichun/sketches/E8ob3glGd)
 - Annan-- (https://editor.p5js.org/ay2494/full/h5YrUCF8D)
 - Carla-- (https://editor.p5js.org/guzmanpurple/full/iwCKah98i)
-
 
 ## Week 02 Homework
 
