@@ -3,3 +3,8 @@
  
  Assignment 02 https://editor.p5js.org/dx444/sketches/s4WJUt2eS
  
+
+** Final Project Proposal:**
+
+ 
+My idea is to make a short animation effect through P5js, change the code in it based on the animation created by Openprocessing artists, and finally form a new sketch.
