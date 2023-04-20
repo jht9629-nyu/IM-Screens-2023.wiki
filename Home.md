@@ -20,6 +20,7 @@
 - Dongxu --[Final](https://editor.p5js.org/dx444/sketches/SpQ-2wByn)
 - Long -- [Final Proposal](https://editor.p5js.org/iscodd/full/XuwNxnnPt)
 - Haonan -- [Final Proposal](https://www.notion.so/haonanqi/W4-Apr-13-492c6fb8668c4610b15ff696ad8b5cac?pvs=4)
+- Anvay -- [Final Proposal](https://pitch.com/public/8a18cfc5-084f-4c3e-b740-edcfee36007e)
 
 ## Week 03 Homework
 
