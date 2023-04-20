@@ -12,7 +12,7 @@ I also train one simple model on the teachable machine.
 
 ![螢幕錄製 2023-03-30 上午11 24 09](https://user-images.githubusercontent.com/97862198/228886171-15bf4428-2e36-4bae-bb4c-9c2b99cfcf6e.gif)
 
-![未命名的作品 3](https://user-images.githubusercontent.com/97862198/233436369-2dcdd504-673e-40e6-a87e-f08a293dd773.jpg)
+
 
 ***
 
@@ -48,7 +48,7 @@ Sketch:  https://editor.p5js.org/yichun/full/LBVrdwCJy
 I test some shader effects, but I am still figuring out what I want to create!
 <img width="1512" alt="截圖 2023-04-20 下午12 30 56" src="https://user-images.githubusercontent.com/97862198/233430241-259fde09-8954-4204-b50e-cc9f9a707197.png">
 <img width="1387" alt="截圖 2023-04-20 下午12 31 37" src="https://user-images.githubusercontent.com/97862198/233430261-faf81d67-b452-4bdf-82ac-9c1595a65e5e.png">
-
+![未命名的作品 3](https://user-images.githubusercontent.com/97862198/233436369-2dcdd504-673e-40e6-a87e-f08a293dd773.jpg)
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 who put the content in the footer > <"
