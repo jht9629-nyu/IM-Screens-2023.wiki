@@ -12,6 +12,7 @@ I also train one simple model on the teachable machine.
 
 ![螢幕錄製 2023-03-30 上午11 24 09](https://user-images.githubusercontent.com/97862198/228886171-15bf4428-2e36-4bae-bb4c-9c2b99cfcf6e.gif)
 
+![未命名的作品 3](https://user-images.githubusercontent.com/97862198/233436369-2dcdd504-673e-40e6-a87e-f08a293dd773.jpg)
 
 ***
 
