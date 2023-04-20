@@ -41,6 +41,12 @@ Sketch:  https://editor.p5js.org/yichun/full/E8ob3glGd
 ![截圖 2023-04-13 上午10 26 48](https://user-images.githubusercontent.com/97862198/231790552-a8610b82-1e62-4646-a801-077be569e32f.png)
 
 
+#Week4
+Sketch:  https://editor.p5js.org/yichun/full/LBVrdwCJy
+
+I test some shader effects, but I am still figuring out what I want to create!
+
+
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 who put the content in the footer > <"
 
