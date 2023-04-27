@@ -3,9 +3,8 @@
 ## week4
 ### Final proposal
 - using p5videokit
-- technoorientalism
-  - https://www.instagram.com/p/CNOsbs3n5m5/
-  - https://www.instagram.com/p/CnRqDHyISzG/
+- use face parts
+- https://www.instagram.com/p/Cn7nVJjPigJ/
 
 ## week1
 
