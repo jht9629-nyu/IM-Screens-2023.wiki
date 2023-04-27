@@ -1,5 +1,12 @@
 # Riho Hagi
 
+## week4
+### Final proposal
+- using p5videokit
+https://www.instagram.com/p/Ck_gFXLgrRJ/
+https://www.instagram.com/p/CNOsbs3n5m5/
+https://www.instagram.com/p/ClucKftPkAf/
+
 ## week1
 
 https://editor.p5js.org/rh3555/full/0Vvrx-wa5
