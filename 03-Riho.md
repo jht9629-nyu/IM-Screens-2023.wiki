@@ -3,6 +3,8 @@
 ## week4
 ### Final proposal
 - using p5videokit
+- cyberpunk
+- technoorientalism
 https://www.instagram.com/p/Ck_gFXLgrRJ/
 https://www.instagram.com/p/CNOsbs3n5m5/
 https://www.instagram.com/p/ClucKftPkAf/
