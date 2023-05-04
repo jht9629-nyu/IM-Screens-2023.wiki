@@ -1,4 +1,4 @@
-# Week7
+# week7
 
 Sketch1(background):  https://lan-color.netlify.app/
 <br>
@@ -19,7 +19,7 @@ P5 Code: https://editor.p5js.org/yichun/sketches/m8czkBkGr
 ***
 
 <br>
-# Week4
+# week4
 Sketch:  https://editor.p5js.org/yichun/full/LBVrdwCJy
 
 I test some shader effects, but I am still figuring out what I want to create!
