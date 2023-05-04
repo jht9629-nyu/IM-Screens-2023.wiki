@@ -17,6 +17,11 @@ Test
 - Bruce -- [[Central](https://editor.p5js.org/MagiTheProphet/sketches/KlJN_fdG-) / [Peripheral](https://editor.p5js.org/MagiTheProphet/sketches/l0Em4pJ0n)]
 - Yulin -- [Final-Fake Surveillance Cam](https://editor.p5js.org/Yulin/full/EZbpAAFL1)
 
+
+<img width="672" alt="Screenshot 2023-05-04 at 1 50 45 PM" src="https://user-images.githubusercontent.com/5990045/236289856-bfcd42ef-fb27-4029-8559-f5e7f2f5a665.png">
+
+
+
 ## Week 04 Homework
 
 - prepare your final project proposal
