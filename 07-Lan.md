@@ -1,4 +1,4 @@
-# week7
+# Week7
 
 Sketch1(background):  https://lan-color.netlify.app/
 <br>
