@@ -51,6 +51,7 @@ I test some shader effects, but I am still figuring out what I want to create!
 
 # Week7
 Sketch1(background):  https://lan-color.netlify.app/
+<br>
 Sketch2(front): https://lan-blackandwhite.netlify.app/
 
 ![digitalversion](https://user-images.githubusercontent.com/97862198/236281502-52bb0d87-c3dd-47ad-89e5-880ea4374076.gif)
