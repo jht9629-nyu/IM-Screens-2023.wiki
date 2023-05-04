@@ -19,7 +19,7 @@ P5 Code: https://editor.p5js.org/yichun/sketches/m8czkBkGr
 ***
 
 <br>
-# week4
+# week4 <br>
 Sketch:  https://editor.p5js.org/yichun/full/LBVrdwCJy
 
 I test some shader effects, but I am still figuring out what I want to create!
