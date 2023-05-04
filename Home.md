@@ -12,7 +12,7 @@ Test
 - Mathew -- [McCall Echo](https://github.com/mathewolson/mccallecho-project)
 - Armon -- [PIXEL PLAY] (https://www.shadertoy.com/view/Dtt3W2)
 - Anvay -- [Engraving Egypt](https://pitch.com/public/8a18cfc5-084f-4c3e-b740-edcfee36007e)
-
+- Riho -- [Emoji Face](https://editor.p5js.org/rh3555/full/CmlfWTgRY)
 ## Week 04 Homework
 
 - prepare your final project proposal
