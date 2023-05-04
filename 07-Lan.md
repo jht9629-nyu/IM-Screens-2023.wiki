@@ -49,8 +49,17 @@ I test some shader effects, but I am still figuring out what I want to create!
 <img width="1512" alt="截圖 2023-04-20 下午12 30 56" src="https://user-images.githubusercontent.com/97862198/233430241-259fde09-8954-4204-b50e-cc9f9a707197.png">
 <img width="1387" alt="截圖 2023-04-20 下午12 31 37" src="https://user-images.githubusercontent.com/97862198/233430261-faf81d67-b452-4bdf-82ac-9c1595a65e5e.png">
 
+# Week7
+Sketch1(background):  https://lan-color.netlify.app/
+Sketch2(front): https://lan-blackandwhite.netlify.app/
+
+![digitalversion](https://user-images.githubusercontent.com/97862198/236281502-52bb0d87-c3dd-47ad-89e5-880ea4374076.gif)
+
+![physicalVersion](https://user-images.githubusercontent.com/97862198/236281836-f3f4118a-2600-44b4-8d25-71c88e9fe87b.gif)
+
+
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-who put the content in the footer > <"
+
 
 ***
