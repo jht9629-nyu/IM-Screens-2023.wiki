@@ -55,6 +55,8 @@ Sketch2(front): https://lan-blackandwhite.netlify.app/
 
 ![digitalversion](https://user-images.githubusercontent.com/97862198/236281502-52bb0d87-c3dd-47ad-89e5-880ea4374076.gif)
 
+<br>
+
 ![physicalVersion](https://user-images.githubusercontent.com/97862198/236281836-f3f4118a-2600-44b4-8d25-71c88e9fe87b.gif)
 
 
