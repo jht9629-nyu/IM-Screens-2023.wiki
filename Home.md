@@ -2,6 +2,12 @@
 
 [Screen allocation spreadsheet](https://docs.google.com/spreadsheets/d/1eMLdZauqS5qzDRSNc-vvDSxh_qcqqEmpMbMYTgt_4w4/edit#gid=0)
 
+## Week 07 Final
+
+- final project
+
+- Your NickName -- [Title](Link to your final sketch/git repo)
+
 ## Week 04 Homework
 
 - prepare your final project proposal
@@ -22,6 +28,7 @@
 - Haonan -- [Final Proposal](https://www.notion.so/haonanqi/W4-Apr-13-492c6fb8668c4610b15ff696ad8b5cac?pvs=4)
 - Anvay -- [Final Proposal](https://pitch.com/public/8a18cfc5-084f-4c3e-b740-edcfee36007e)
 - Annan-- (https://editor.p5js.org/ay2494/full/geE-xp0c4) -- (https://editor.p5js.org/ay2494/full/UVLVpAxlkB)
+
 ## Week 03 Homework
 
 - Create a p5js sketch that reacts to time and plays full screen
@@ -44,7 +51,6 @@
 - Lan -- [clock](https://editor.p5js.org/yichun/sketches/E8ob3glGd)
 - Annan-- (https://editor.p5js.org/ay2494/full/h5YrUCF8D)
 - Carla-- (https://editor.p5js.org/guzmanpurple/full/iwCKah98i)
-
 
 ## Week 02 Homework
 
