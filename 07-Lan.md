@@ -50,10 +50,12 @@ I test some shader effects, but I am still figuring out what I want to create!
 <img width="1387" alt="截圖 2023-04-20 下午12 31 37" src="https://user-images.githubusercontent.com/97862198/233430261-faf81d67-b452-4bdf-82ac-9c1595a65e5e.png">
 
 # Week7
+///////
 Sketch1(background):  https://lan-color.netlify.app/
 <br>
 P5 Code: https://editor.p5js.org/yichun/sketches/yMvKtTIWV
 <br>
+//////////
 Sketch2(front): https://lan-blackandwhite.netlify.app/
 <br>
 P5 Code: https://editor.p5js.org/yichun/sketches/m8czkBkGr
