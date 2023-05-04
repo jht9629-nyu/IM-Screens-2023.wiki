@@ -1,3 +1,21 @@
+# Week7
+///////
+Sketch1(background):  https://lan-color.netlify.app/
+<br>
+P5 Code: https://editor.p5js.org/yichun/sketches/yMvKtTIWV
+<br>
+//////////
+Sketch2(front): https://lan-blackandwhite.netlify.app/
+<br>
+P5 Code: https://editor.p5js.org/yichun/sketches/m8czkBkGr
+<br>
+
+![digitalversion](https://user-images.githubusercontent.com/97862198/236281502-52bb0d87-c3dd-47ad-89e5-880ea4374076.gif)
+
+<br>
+
+![ninja4](https://user-images.githubusercontent.com/97862198/236282682-c0f143eb-ce09-42d6-8262-4ae736f283aa.gif)
+
 # Week 1
 
 Sketch: https://editor.p5js.org/yichun/sketches/aAOluyJLm
@@ -48,26 +66,10 @@ I test some shader effects, but I am still figuring out what I want to create!
 <img width="1387" alt="截圖 2023-04-20 下午12 31 37" src="https://user-images.githubusercontent.com/97862198/233430261-faf81d67-b452-4bdf-82ac-9c1595a65e5e.png">
 
 
-<a id="week7">
-# Week7
-///////
-Sketch1(background):  https://lan-color.netlify.app/
-<br>
-P5 Code: https://editor.p5js.org/yichun/sketches/yMvKtTIWV
-<br>
-//////////
-Sketch2(front): https://lan-blackandwhite.netlify.app/
-<br>
-P5 Code: https://editor.p5js.org/yichun/sketches/m8czkBkGr
-<br>
 
-![digitalversion](https://user-images.githubusercontent.com/97862198/236281502-52bb0d87-c3dd-47ad-89e5-880ea4374076.gif)
 
-<br>
 
-![ninja4](https://user-images.githubusercontent.com/97862198/236282682-c0f143eb-ce09-42d6-8262-4ae736f283aa.gif)
 
-</a>
 
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
