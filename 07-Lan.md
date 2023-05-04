@@ -12,12 +12,11 @@ P5 Code: https://editor.p5js.org/yichun/sketches/m8czkBkGr
 ![digitalversion](https://user-images.githubusercontent.com/97862198/236281502-52bb0d87-c3dd-47ad-89e5-880ea4374076.gif)
 <br>
 ![ninja4](https://user-images.githubusercontent.com/97862198/236282682-c0f143eb-ce09-42d6-8262-4ae736f283aa.gif)
+<br>
+<br>
 ***
 
-
-
-
-<br><br><br>
+<br>
 # Week4
 Sketch:  https://editor.p5js.org/yichun/full/LBVrdwCJy
 
