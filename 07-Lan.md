@@ -1,10 +1,10 @@
 # Week7
-///////
+
 Sketch1(background):  https://lan-color.netlify.app/
 <br>
 P5 Code: https://editor.p5js.org/yichun/sketches/yMvKtTIWV
 <br>
-//////////
+
 Sketch2(front): https://lan-blackandwhite.netlify.app/
 <br>
 P5 Code: https://editor.p5js.org/yichun/sketches/m8czkBkGr
